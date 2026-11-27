@@ -1,0 +1,6 @@
+{
+  "TENT-2P": {"name": "Trekking tent 2 persons", "price": 189.00},
+  "BAG-30L": {"name": "Daypack 30 litre", "price": 64.50},
+  "STOVE-G": {"name": "Gas stove compact", "price": 39.95},
+  "MAT-AIR": {"name": "Air sleeping mat", "price": 79.00}
+}

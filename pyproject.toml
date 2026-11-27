@@ -1,0 +1,14 @@
+[project]
+name = "order-intake-bot"
+version = "0.1.0"
+description = "Practice project for learnautomatedtesting.com: turn supplier order emails into validated orders with an LLM, and prove it works with pytest."
+requires-python = ">=3.10"
+dependencies = ["requests>=2.32"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["contract: talks to the local fake ERP over real HTTP"]

@@ -1,0 +1,3 @@
+{"supplier": "Peak Packs", "order_number": "PO-20418", "delivery_date": "2026-12-17",
+ "lines": [{"sku": "BAG-30L", "quantity": 40, "unit_price": 71.00},
+           {"sku": "MAT-AIR", "quantity": 12, "unit_price": 79.00}]}

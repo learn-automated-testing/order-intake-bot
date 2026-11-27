@@ -1,0 +1,3 @@
+{"supplier": "Outdoor Supply BV", "order_number": "PO-20417", "delivery_date": "2026-12-14",
+ "lines": [{"sku": "TENT-2P", "quantity": 10, "unit_price": 189.00},
+           {"sku": "STOVE-G", "quantity": 24, "unit_price": 39.95}]}
